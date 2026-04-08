@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.hero {
+  height: 100vh;
+  background: url('./image/nail.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  text-align: center;
+  position: relative;
+  gap: 24px;
+}
+
+.hero-content {
+  align-items: center;
+  max-width: 800px;
+  padding: 40px 30px;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+} 
+
+.hero-title {
+  font-size: 100px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #fafafa;
+}
+
+.hero-description {
+  font-size: 25px;
+  margin-bottom: 25px;
+  opacity: 0.9;
+  color: #fafafa;
+}
+
+.hero-button {
+    margin-top: 56px;
+    background-color: #080606;
+    border: 1px;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fafafa
+    
+}
+
+.hero-button:hover {
+  background: white;
+  color: rgb(12, 4, 4);
+}
+.hero-icon {
+    position: absolute;
+    bottom: 20px;     
+    left: 50%;         
+    transform: translateX(-50%); 
+    font-size: 2rem;
+    color: white;
+    animation: bounce 1.0s infinite ease-in-out;
+} 
+
+/* Animation */
+@keyframes bounce {
+    0% {
+        transform: translate(-50%, 0);
+    }
+    50% {
+        transform: translate(-50%, -10px); /* move up */
+    }
+    100% {
+        transform: translate(-50%, -3px); /* move back down */
+    }
+}
+
+.highlights {
+  margin-top: 85px;
+  padding: 80px 72px;
+  background: #f9fafb;
+}
+
+.highlight-title {
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.highlight-text {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+/* CARD DESIGN */
+.service-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* PRICE STYLE */
+.price {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 18px;
+  color: #111;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
